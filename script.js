@@ -18,8 +18,8 @@ const SITE_LINKS = {
   },
 
   // IMPORTANT: replace these with your real WhatsApp number and Telegram username.
-  whatsapp: "https://wa.me/94XXXXXXXXX",
-  telegram: "https://t.me/YOUR_CHANNEL"
+  whatsapp: "https://whatsapp.com/channel/0029VbA5Xy23QxS7GDKIEe36",
+  telegram: "https://t.me/smartclassroomlk"
 };
 
 /* EDITABLE HOMEPAGE CONTENT */
