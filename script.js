@@ -14,7 +14,7 @@ const SITE_LINKS = {
     4: "grade-4.html", 5: "grade-5.html", 6: "grade-6.html",
     7: "grade-7.html", 8: "grade-8.html", 9: "grade-9.html",
     10: "grade-10.html", 11: "grade-11.html",
-    12: "grade-12.html", 13: "grade-13.html"
+    12: "grade-12.smartclassroom-lk-com.workers.dev", 13: "https://grade13.smartclassroom-lk-com.workers.dev"
   },
 
   // IMPORTANT: replace these with your real WhatsApp number and Telegram username.
