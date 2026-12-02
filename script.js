@@ -30,13 +30,12 @@ const MANUAL_CONTENT = {
   advertisements: [
      { title: "electric", image: "brain-electric.jpg", link: "https://whatsapp.com/channel/0029VbA5Xy23QxS7GDKIEe36" }
   ],
-
   // Change title and date/time (Sri Lanka local time) for each exam.
   // Format: YYYY-MM-DDTHH:MM:SS
   examCounters: [
-    { title: "GCE A/L Examination", date: "2027-08-03T08:00:00" },
-    { title: "GCE O/L Examination", date: "2027-12-07T08:00:00" },
-    { title: "Grade 5 Scholarship Examination", date: "2027-08-01T09:30:00" }
+    { title: "2027 GCE A/L Examination", date: "2027-08-03T08:00:00" },
+    { title: "2027 GCE O/L Examination", date: "2027-12-07T08:00:00" },
+    { title: "2027 Grade 5 Scholarship Examination", date: "2027-08-01T09:30:00" }
   ],
 
   // EDIT RESULT BUTTON TITLES AND LINKS HERE.
