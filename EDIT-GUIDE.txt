@@ -1,0 +1,32 @@
+SMART CLASSROOM.LK HOMEPAGE UPDATE
+
+Upload/replace these three files in the same folder in your GitHub repository:
+- index.html
+- style.css
+- script.js
+
+MANUAL EDITING:
+Open script.js and edit the clearly labelled sections:
+1. SITE_LINKS: WhatsApp, Telegram and navigation links.
+2. GRADES: add/remove/rename grade buttons and change each link.
+3. MANUAL_CONTENT.featuredVideo: paste a direct MP4/WebM video URL. It loops automatically.
+4. MANUAL_CONTENT.advertisements: each item has title, image and link.
+5. MANUAL_CONTENT.examCounters: edit the three exam titles and dates. Date format: YYYY-MM-DDTHH:MM:SS (Sri Lanka local time).
+6. MANUAL_CONTENT.results: edit result button titles and links.
+7. MANUAL_CONTENT.mysteriousWorld and mysteriousUniverse: add/remove posts with title, image and link.
+
+To remove any card/button/post, delete its object from the relevant array. Keep commas between objects.
+The supplied design colours, logo, header navigation, search bar, footer, WhatsApp and Telegram floating buttons are retained.
+The featured video must be a direct video-file URL, not a YouTube watch-page URL.
+
+
+SEO FILES ADDED
+- robots.txt: allows standard search-engine crawlers and points to the sitemap.
+- sitemap.xml: currently lists the homepage only. Add other pages only after confirming they exist and are publicly accessible.
+- index.html: includes canonical URL, indexing directives, social sharing metadata and WebSite structured data.
+
+DEPLOYMENT
+Upload/commit index.html, robots.txt and sitemap.xml to the same public root directory from which Cloudflare serves the website assets. Keep style.css and script.js unchanged. If your Worker is configured to generate every response from JavaScript instead of serving static assets, configure it to serve /robots.txt and /sitemap.xml as files too. After deployment, test these URLs:
+https://www.smartclassroom-lk-com.workers.dev/robots.txt
+https://www.smartclassroom-lk-com.workers.dev/sitemap.xml
+Then verify the site in Google Search Console and submit sitemap.xml.
